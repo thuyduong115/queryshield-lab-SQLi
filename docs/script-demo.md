@@ -347,3 +347,9 @@ wsl docker compose --env-file .env -f infra/compose.yaml down
 ```
 
 Khi không demo nữa, đặt `LAB_ENABLE_UNSAFE=false` trong `.env`.
+
+
+Tiếp nối phần trình bày của các bạn trước, em sẽ trình bày về những rủi ro bảo mật và ảnh hưởng của SQL Injection đối với doanh nghiệp.
+
+Đặc biệt, trong phần này, em sẽ tập trung vào một dạng SQL Injection khó phát hiện hơn, đó là Second-order SQL Injection.
+
