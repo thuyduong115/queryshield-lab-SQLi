@@ -33,13 +33,13 @@ Kết quả mong đợi của `check`: `dataset_version: fixtures-v3-shop`, `lab
 
 Mở sẵn các tab. Các URL dưới đây dùng cổng của máy tác giả (`WEB_PORT=15173`, `API_PORT=18000`). Nếu bạn giữ mặc định trong `.env.example`, thay bằng `5173` và `8000`.
 
-| Tab                   | URL                                  |
-| --------------------- | ------------------------------------ |
-| Cửa hàng            | http://127.0.0.1:15173/              |
-| Đăng nhập          | http://127.0.0.1:15173/login         |
-| Hồ sơ & đơn hàng | http://127.0.0.1:15173/profile       |
-| Bảng quan sát SQL   | http://127.0.0.1:15173/admin         |
-| Health API            | http://127.0.0.1:18000/api/v1/health |
+| Tab               | URL                                  |
+| ----------------- | ------------------------------------ |
+| Cửa hàng          | http://127.0.0.1:15173/              |
+| Đăng nhập         | http://127.0.0.1:15173/login         |
+| Hồ sơ & đơn hàng  | http://127.0.0.1:15173/profile       |
+| Bảng quan sát SQL | http://127.0.0.1:15173/admin         |
+| Health API        | http://127.0.0.1:18000/api/v1/health |
 
 Mở trong editor để chiếu code:
 
@@ -56,12 +56,12 @@ apps/api/src/queryshield_api/modules/laboratory/adapters/shop_queries.py
 
 ---
 
-## 1. Đăng nhập — `/login`
+## 1. Đăng nhập — `/login` (Nhi)
 
 Tài khoản fixture:
 
-| username      | password            |
-| ------------- | ------------------- |
+| username    | password          |
+| ----------- | ----------------- |
 | `student01` | `StudentDemo123!` |
 | `admin`     | `AdminDemo123!`   |
 | `staff01`   | `StaffDemo123!`   |
