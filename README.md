@@ -11,15 +11,17 @@
 
 ## Mục lục
 
-- [Project minh họa điều gì](#project-minh-họa-điều-gì)
-- [Ảnh chụp màn hình](#ảnh-chụp-màn-hình)
-- [Kiến trúc](#kiến-trúc)
-- [Khác biệt duy nhất: nối chuỗi và bind tham số](#khác-biệt-duy-nhất-nối-chuỗi-và-bind-tham-số)
-- [Chạy thử](#chạy-thử)
-- [Kiểm thử](#kiểm-thử)
-- [Ranh giới an toàn](#ranh-giới-an-toàn)
-- [Cấu trúc thư mục](#cấu-trúc-thư-mục)
-- [Tài liệu](#tài-liệu)
+- [QueryShield Lab](#queryshield-lab)
+  - [Mục lục](#mục-lục)
+  - [Project minh họa điều gì](#project-minh-họa-điều-gì)
+  - [Ảnh chụp màn hình](#ảnh-chụp-màn-hình)
+  - [Kiến trúc](#kiến-trúc)
+  - [Khác biệt duy nhất: nối chuỗi và bind tham số](#khác-biệt-duy-nhất-nối-chuỗi-và-bind-tham-số)
+  - [Chạy thử](#chạy-thử)
+  - [Kiểm thử](#kiểm-thử)
+  - [Ranh giới an toàn](#ranh-giới-an-toàn)
+  - [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+  - [Tài liệu](#tài-liệu)
 
 ## Project minh họa điều gì
 
@@ -258,3 +260,4 @@ reports/evaluation/          kết quả đánh giá đã xuất
 | [`schema.py`](apps/api/src/queryshield_api/db/schema.py), [`fixtures.py`](apps/api/src/queryshield_api/db/fixtures.py) | Schema database, dữ liệu giả và phân quyền role |
 
 Kết quả đánh giá trong `reports/evaluation/2026-11-13-*` được đo trên bộ dữ liệu cũ `fixtures-v2` (mật khẩu bcrypt). Đó là bản ghi lịch sử, không phải số đo của phiên bản hiện tại.
+Hihi
