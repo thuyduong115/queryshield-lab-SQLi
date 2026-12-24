@@ -1,4 +1,3 @@
-# Khanh
 """Fixed SQL shared by both shop implementations: only value handling differs."""
 
 PRODUCT_COLUMNS = "SELECT id, name, category, price, published FROM demo.products"
