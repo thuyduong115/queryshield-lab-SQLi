@@ -35,7 +35,7 @@ class Parameter:
 class Inspector:
     query_template: str
     sql_preview_redacted: str
-    preview_label: str
+    # preview_label: str
     segments: list[Segment]
     parameters: list[Parameter]
     explanation_code: Literal["UNSAFE_CONCATENATION", "PARAMETER_BINDING"]
@@ -118,7 +118,7 @@ def vulnerable_inspector(username: str, template: str, parts_builder) -> Inspect
     return Inspector(
         query_template=template,
         sql_preview_redacted=preview,
-        preview_label=PREVIEW_LABEL,
+        # preview_label=PREVIEW_LABEL,
         segments=segments,
         parameters=[],
         explanation_code="UNSAFE_CONCATENATION",
@@ -141,7 +141,7 @@ def secure_inspector(username: str, template: str) -> Inspector:
     return Inspector(
         query_template=template,
         sql_preview_redacted=template,
-        preview_label=PREVIEW_LABEL,
+        # preview_label=PREVIEW_LABEL,
         segments=segments,
         parameters=[
             Parameter(1, "username", "text", username, False),
